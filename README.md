@@ -1,4 +1,4 @@
-# 📊 Task 4 – SQL for Data Analysis
+# 📊 Financial SQL Analytics
 
 ## 📌 Objective
 The objective of this project is to analyze a financial dataset using SQL by applying filtering, aggregation, joins, views, subqueries, and indexing techniques to extract meaningful business insights.
